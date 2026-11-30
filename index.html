@@ -3,115 +3,105 @@
 
 
 
-<main id="top">
-  <!-- Hero Overview -->
-  <section class="hero">
-    <div class="container">
-      <span class="eyebrow">Pure HTML &amp; CSS Reference</span>
-      <h1>Master the <span>Git &amp; GitHub</span> Developer Workflow</h1>
-      <p class="hero-lead">
-        A practical, step-by-step handbook covering how to push local code to GitHub,
-        onboard onto a company repository, pull teammates' latest updates safely, and
-        record multiple clean commi,,,,,,,,,,,,ts in a single workday.
+
+
+<div class="overview-grid">
+  <a class="overview-card" href="#push-workflow">
+    <span class="overview-num">01 / PUSH WORKFLOW</span>
+    <h2>Local to GitHub</h2>
+    <p>Initialize a project, stage files, commit snapshots, and push to GitHub.</p>
+  </a>
+  <a class="overview-card" href="#company-workflow">
+    <span class="overview-num">02 / ONBOARDING</span>
+    <h2>Company Workflow</h2>
+    <p>Clone a company repo, create feature branches, and open Pull Requests.</p>
+  </a>
+  <a class="overview-card" href="#latest-changes">
+    <span class="overview-num">03 / STAYING SYNCED</span>
+    <h2>Get Latest Changes</h2>
+    <p>Use fetch, pull, merge, and stash to sync updates without losing work.</p>
+  </a>
+  <a class="overview-card" href="#daily-commits">
+    <span class="overview-num">04 / REAL EXAMPLE</span>
+    <h2>Many Commits / Day</h2>
+    <p>A full 9 AM–5 PM timeline showing 5 clean commits on a real feature.</p>
+  </a>
+</div>
+</div>
+</section>
+
+<!-- SECTION 1: Local to GitHub Push Workflow -->
+<section id="push-workflow" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge badge-sky">01 &bull; Local to GitHub</span>
+      <h2>Git Push Workflow &amp; Commands</h2>
+      <p>
+        Git works in stages. You edit files on your machine, select which changes belong
+        in the next snapshot (staging), save that snapshot locally (commit), and upload
+        commits to GitHub (push).
       </p>
-
-      <div class="overview-grid">
-        <a class="overview-card" href="#push-workflow">
-          <span class="overview-num">01 / PUSH WORKFLOW</span>
-          <h2>Local to GitHub</h2>
-          <p>Initialize a project, stage files, commit snapshots, and push to GitHub.</p>
-        </a>
-        <a class="overview-card" href="#company-workflow">
-          <span class="overview-num">02 / ONBOARDING</span>
-          <h2>Company Workflow</h2>
-          <p>Clone a company repo, create feature branches, and open Pull Requests.</p>
-        </a>
-        <a class="overview-card" href="#latest-changes">
-          <span class="overview-num">03 / STAYING SYNCED</span>
-          <h2>Get Latest Changes</h2>
-          <p>Use fetch, pull, merge, and stash to sync updates without losing work.</p>
-        </a>
-        <a class="overview-card" href="#daily-commits">
-          <span class="overview-num">04 / REAL EXAMPLE</span>
-          <h2>Many Commits / Day</h2>
-          <p>A full 9 AM–5 PM timeline showing 5 clean commits on a real feature.</p>
-        </a>
-      </div>
     </div>
-  </section>
 
-  <!-- SECTION 1: Local to GitHub Push Workflow -->
-  <section id="push-workflow" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge badge-sky">01 &bull; Local to GitHub</span>
-        <h2>Git Push Workflow &amp; Commands</h2>
-        <p>
-          Git works in stages. You edit files on your machine, select which changes belong
-          in the next snapshot (staging), save that snapshot locally (commit), and upload
-          commits to GitHub (push).
-        </p>
-      </div>
+    <!-- Pure CSS 4-Stage Pipeline Diagram -->
+    <div class="diagram-box" role="region" aria-label="Local to GitHub Pipeline">
+      <p class="diagram-title">Visual Flow: Local Computer &rarr; GitHub</p>
+      <div class="pipeline">
+        <div class="pipe-node amber">
+          <div class="pipe-label">Stage 1</div>
+          <h3>Working Directory</h3>
+          <p>Your project folder where you create and edit files like <code>index.html</code>.</p>
+        </div>
 
-      <!-- Pure CSS 4-Stage Pipeline Diagram -->
-      <div class="diagram-box" role="region" aria-label="Local to GitHub Pipeline">
-        <p class="diagram-title">Visual Flow: Local Computer &rarr; GitHub</p>
-        <div class="pipeline">
-          <div class="pipe-node amber">
-            <div class="pipe-label">Stage 1</div>
-            <h3>Working Directory</h3>
-            <p>Your project folder where you create and edit files like <code>index.html</code>.</p>
-          </div>
+        <div class="pipe-arrow" aria-hidden="true">
+          <span class="arrow-glyph">&rarr;</span>
+          <span>git add</span>
+        </div>
 
-          <div class="pipe-arrow" aria-hidden="true">
-            <span class="arrow-glyph">&rarr;</span>
-            <span>git add</span>
-          </div>
+        <div class="pipe-node sky">
+          <div class="pipe-label">Stage 2</div>
+          <h3>Staging Area</h3>
+          <p>The waiting room holding only the changes you want in the next commit.</p>
+        </div>
 
-          <div class="pipe-node sky">
-            <div class="pipe-label">Stage 2</div>
-            <h3>Staging Area</h3>
-            <p>The waiting room holding only the changes you want in the next commit.</p>
-          </div>
+        <div class="pipe-arrow" aria-hidden="true">
+          <span class="arrow-glyph">&rarr;</span>
+          <span>git commit</span>
+        </div>
 
-          <div class="pipe-arrow" aria-hidden="true">
-            <span class="arrow-glyph">&rarr;</span>
-            <span>git commit</span>
-          </div>
+        <div class="pipe-node violet">
+          <div class="pipe-label">Stage 3</div>
+          <h3>Local Repository</h3>
+          <p>Saved version history stored inside the hidden <code>.git</code> folder on your PC.</p>
+        </div>
 
-          <div class="pipe-node violet">
-            <div class="pipe-label">Stage 3</div>
-            <h3>Local Repository</h3>
-            <p>Saved version history stored inside the hidden <code>.git</code> folder on your PC.</p>
-          </div>
+        <div class="pipe-arrow" aria-hidden="true">
+          <span class="arrow-glyph">&rarr;</span>
+          <span>git push</span>
+        </div>
 
-          <div class="pipe-arrow" aria-hidden="true">
-            <span class="arrow-glyph">&rarr;</span>
-            <span>git push</span>
-          </div>
-
-          <div class="pipe-node emerald">
-            <div class="pipe-label">Stage 4</div>
-            <h3>GitHub Remote</h3>
-            <p>Cloud repository (<code>origin</code>) where your team sees and merges your commits.</p>
-          </div>
+        <div class="pipe-node emerald">
+          <div class="pipe-label">Stage 4</div>
+          <h3>GitHub Remote</h3>
+          <p>Cloud repository (<code>origin</code>) where your team sees and merges your commits.</p>
         </div>
       </div>
+    </div>
 
-      <div class="grid-2">
-        <!-- First-Time Push -->
-        <div class="card">
-          <h3>First-Time Push (New Local Project)</h3>
-          <p>
-            Use these commands once when you created a folder on your computer and want
-            to upload it to a brand-new empty repository on GitHub.
-          </p>
-          <div class="code-block">
-            <div class="code-head">
-              <div class="code-dots"><span></span><span></span><span></span></div>
-              <span>Terminal &mdash; Initial Setup &amp; Push</span>
-            </div>
-            <pre><code><span class="cmt"># 1. Go inside your project folder</span>
+    <div class="grid-2">
+      <!-- First-Time Push -->
+      <div class="card">
+        <h3>First-Time Push (New Local Project)</h3>
+        <p>
+          Use these commands once when you created a folder on your computer and want
+          to upload it to a brand-new empty repository on GitHub.
+        </p>
+        <div class="code-block">
+          <div class="code-head">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <span>Terminal &mdash; Initial Setup &amp; Push</span>
+          </div>
+          <pre><code><span class="cmt"># 1. Go inside your project folder</span>
 <span class="cmd">cd</span> my-project
 
 <span class="cmt"># 2. Turn this folder into a Git repository</span>
@@ -134,23 +124,23 @@
 
 <span class="cmt"># 8. Push commits and link local main to origin/main</span>
 <span class="cmd">git push</span> <span class="flag">-u</span> origin main</code></pre>
-          </div>
         </div>
+      </div>
 
-        <!-- Regular Daily Push -->
-        <div class="card">
-          <h3>Every Push After That (Daily Loop)</h3>
-          <p>
-            Once <code>origin</code> and <code>-u</code> (upstream tracking) are set up,
-            you never repeat <code>git init</code> or <code>git remote add</code>. You only
-            repeat the add &rarr; commit &rarr; push cycle.
-          </p>
-          <div class="code-block">
-            <div class="code-head">
-              <div class="code-dots"><span></span><span></span><span></span></div>
-              <span>Terminal &mdash; Subsequent Updates</span>
-            </div>
-            <pre><code><span class="cmt"># 1. Verify which files changed</span>
+      <!-- Regular Daily Push -->
+      <div class="card">
+        <h3>Every Push After That (Daily Loop)</h3>
+        <p>
+          Once <code>origin</code> and <code>-u</code> (upstream tracking) are set up,
+          you never repeat <code>git init</code> or <code>git remote add</code>. You only
+          repeat the add &rarr; commit &rarr; push cycle.
+        </p>
+        <div class="code-block">
+          <div class="code-head">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <span>Terminal &mdash; Subsequent Updates</span>
+          </div>
+          <pre><code><span class="cmt"># 1. Verify which files changed</span>
 <span class="cmd">git status</span>
 
 <span class="cmt"># 2. Stage specific files or everything (.)</span>
@@ -164,85 +154,85 @@
 
 <span class="cmt"># Optional: verify connected remote URL anytime</span>
 <span class="cmd">git remote</span> <span class="flag">-v</span></code></pre>
-          </div>
-          <div class="callout callout-info">
-            <strong>Authentication Note</strong>
-            <p>
-              GitHub no longer accepts account passwords for <code>git push</code> over HTTPS.
-              Authenticate using a <strong>Personal Access Token (PAT)</strong>, the GitHub CLI
-              (<code>gh auth login</code>), or an <strong>SSH key</strong>.
-            </p>
-          </div>
+        </div>
+        <div class="callout callout-info">
+          <strong>Authentication Note</strong>
+          <p>
+            GitHub no longer accepts account passwords for <code>git push</code> over HTTPS.
+            Authenticate using a <strong>Personal Access Token (PAT)</strong>, the GitHub CLI
+            (<code>gh auth login</code>), or an <strong>SSH key</strong>.
+          </p>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SECTION 2: Company Developer Workflow (GitHub to Local) -->
-  <section id="company-workflow" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge badge-violet">02 &bull; Working in a Company</span>
-        <h2>Getting Code from GitHub to Local as a Developer</h2>
-        <p>
-          In a company, the codebase already lives on GitHub. You do <strong>not</strong> run
-          <code>git init</code>, and you do <strong>not</strong> commit directly to
-          <code>main</code>. Follow the branch-and-Pull-Request workflow below.
-        </p>
-      </div>
+<!-- SECTION 2: Company Developer Workflow (GitHub to Local) -->
+<section id="company-workflow" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge badge-violet">02 &bull; Working in a Company</span>
+      <h2>Getting Code from GitHub to Local as a Developer</h2>
+      <p>
+        In a company, the codebase already lives on GitHub. You do <strong>not</strong> run
+        <code>git init</code>, and you do <strong>not</strong> commit directly to
+        <code>main</code>. Follow the branch-and-Pull-Request workflow below.
+      </p>
+    </div>
 
-      <!-- 6-Step Company Lifecycle -->
-      <div class="diagram-box" role="region" aria-label="Company Developer Lifecycle">
-        <p class="diagram-title">Company Feature Lifecycle (6 Steps)</p>
-        <div class="lifecycle">
-          <div class="life-step">
-            <span class="num">1</span>
-            <h3>Clone Repo</h3>
-            <p>Download the full company repo &amp; history once with <code>git clone</code>.</p>
-          </div>
-          <div class="life-step">
-            <span class="num">2</span>
-            <h3>Create Branch</h3>
-            <p>Branch off <code>main</code> for your ticket (e.g. <code>feature/login</code>).</p>
-          </div>
-          <div class="life-step">
-            <span class="num">3</span>
-            <h3>Code &amp; Commit</h3>
-            <p>Build the task and save clean commits locally on your branch.</p>
-          </div>
-          <div class="life-step">
-            <span class="num">4</span>
-            <h3>Push Branch</h3>
-            <p>Upload your branch to GitHub with <code>git push -u origin ...</code>.</p>
-          </div>
-          <div class="life-step">
-            <span class="num">5</span>
-            <h3>Pull Request</h3>
-            <p>Open a PR on GitHub so teammates review and run automated tests.</p>
-          </div>
-          <div class="life-step">
-            <span class="num">6</span>
-            <h3>Review &amp; Merge</h3>
-            <p>Push fixes if requested; once approved, merge into <code>main</code>.</p>
-          </div>
+    <!-- 6-Step Company Lifecycle -->
+    <div class="diagram-box" role="region" aria-label="Company Developer Lifecycle">
+      <p class="diagram-title">Company Feature Lifecycle (6 Steps)</p>
+      <div class="lifecycle">
+        <div class="life-step">
+          <span class="num">1</span>
+          <h3>Clone Repo</h3>
+          <p>Download the full company repo &amp; history once with <code>git clone</code>.</p>
+        </div>
+        <div class="life-step">
+          <span class="num">2</span>
+          <h3>Create Branch</h3>
+          <p>Branch off <code>main</code> for your ticket (e.g. <code>feature/login</code>).</p>
+        </div>
+        <div class="life-step">
+          <span class="num">3</span>
+          <h3>Code &amp; Commit</h3>
+          <p>Build the task and save clean commits locally on your branch.</p>
+        </div>
+        <div class="life-step">
+          <span class="num">4</span>
+          <h3>Push Branch</h3>
+          <p>Upload your branch to GitHub with <code>git push -u origin ...</code>.</p>
+        </div>
+        <div class="life-step">
+          <span class="num">5</span>
+          <h3>Pull Request</h3>
+          <p>Open a PR on GitHub so teammates review and run automated tests.</p>
+        </div>
+        <div class="life-step">
+          <span class="num">6</span>
+          <h3>Review &amp; Merge</h3>
+          <p>Push fixes if requested; once approved, merge into <code>main</code>.</p>
         </div>
       </div>
+    </div>
 
-      <div class="step-stack">
-        <article class="step-item">
-          <div class="step-circle">01</div>
-          <div class="step-body">
-            <h3>Clone the Company Repository (Day 1 Setup)</h3>
-            <p>
-              Copy the repository URL from GitHub (HTTPS or SSH). <code>git clone</code>
-              downloads all files, commits, and automatically configures <code>origin</code>.
-            </p>
-            <div class="code-block">
-              <div class="code-head">
-                <div class="code-dots"><span></span><span></span><span></span></div>
-                <span>Terminal &mdash; Clone &amp; Inspect</span>
-              </div>
-              <pre><code><span class="cmt"># Download company repo into a new folder</span>
+    <div class="step-stack">
+      <article class="step-item">
+        <div class="step-circle">01</div>
+        <div class="step-body">
+          <h3>Clone the Company Repository (Day 1 Setup)</h3>
+          <p>
+            Copy the repository URL from GitHub (HTTPS or SSH). <code>git clone</code>
+            downloads all files, commits, and automatically configures <code>origin</code>.
+          </p>
+          <div class="code-block">
+            <div class="code-head">
+              <div class="code-dots"><span></span><span></span><span></span></div>
+              <span>Terminal &mdash; Clone &amp; Inspect</span>
+            </div>
+            <pre><code><span class="cmt"># Download company repo into a new folder</span>
 <span class="cmd">git clone</span> <span class="url">https://github.com/company-org/web-app.git</span>
 
 <span class="cmt"># Enter the project directory</span>
@@ -251,48 +241,48 @@
 <span class="cmt"># Inspect existing branches and remote URL</span>
 <span class="cmd">git branch</span> <span class="flag">-a</span>
 <span class="cmd">git remote</span> <span class="flag">-v</span></code></pre>
-            </div>
           </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="step-item">
-          <div class="step-circle">02</div>
-          <div class="step-body">
-            <h3>Create a New Branch for Your Assigned Task</h3>
-            <p>
-              Before writing code, make sure <code>main</code> (or <code>develop</code>) is up to date,
-              then create your own isolated branch named after the feature or ticket ID.
-            </p>
-            <div class="code-block">
-              <div class="code-head">
-                <div class="code-dots"><span></span><span></span><span></span></div>
-                <span>Terminal &mdash; Create &amp; Switch Branch</span>
-              </div>
-              <pre><code><span class="cmt"># 1. Switch to main and get latest team code</span>
+      <article class="step-item">
+        <div class="step-circle">02</div>
+        <div class="step-body">
+          <h3>Create a New Branch for Your Assigned Task</h3>
+          <p>
+            Before writing code, make sure <code>main</code> (or <code>develop</code>) is up to date,
+            then create your own isolated branch named after the feature or ticket ID.
+          </p>
+          <div class="code-block">
+            <div class="code-head">
+              <div class="code-dots"><span></span><span></span><span></span></div>
+              <span>Terminal &mdash; Create &amp; Switch Branch</span>
+            </div>
+            <pre><code><span class="cmt"># 1. Switch to main and get latest team code</span>
 <span class="cmd">git switch</span> main
 <span class="cmd">git pull</span> origin main
 
 <span class="cmt"># 2. Create and move to a new feature branch</span>
 <span class="cmd">git switch</span> <span class="flag">-c</span> feature/JIRA-142-login-ui
 <span class="cmt"># (Older Git equivalent: git checkout -b feature/JIRA-142-login-ui)</span></code></pre>
-            </div>
           </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="step-item">
-          <div class="step-circle">03</div>
-          <div class="step-body">
-            <h3>Make Changes, Commit, Push Your Branch &amp; Open a Pull Request</h3>
-            <p>
-              Work inside your branch, make small commits, push that branch to GitHub,
-              and open a Pull Request (PR) in the GitHub UI for code review.
-            </p>
-            <div class="code-block">
-              <div class="code-head">
-                <div class="code-dots"><span></span><span></span><span></span></div>
-                <span>Terminal &mdash; Push Feature Branch</span>
-              </div>
-              <pre><code><span class="cmt"># Stage and commit your task changes</span>
+      <article class="step-item">
+        <div class="step-circle">03</div>
+        <div class="step-body">
+          <h3>Make Changes, Commit, Push Your Branch &amp; Open a Pull Request</h3>
+          <p>
+            Work inside your branch, make small commits, push that branch to GitHub,
+            and open a Pull Request (PR) in the GitHub UI for code review.
+          </p>
+          <div class="code-block">
+            <div class="code-head">
+              <div class="code-dots"><span></span><span></span><span></span></div>
+              <span>Terminal &mdash; Push Feature Branch</span>
+            </div>
+            <pre><code><span class="cmt"># Stage and commit your task changes</span>
 <span class="cmd">git add</span> login.html login.css
 <span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"feat(auth): build responsive login form"</span>
 
@@ -303,94 +293,94 @@
 <span class="cmd">git add</span> login.css
 <span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"style: increase button focus contrast"</span>
 <span class="cmd">git push</span></code></pre>
-            </div>
           </div>
-        </article>
+        </div>
+      </article>
+    </div>
+
+    <div class="callout callout-warn">
+      <strong>Company Rule: Never Push Directly to <code>main</code></strong>
+      <p>
+        Most company repositories protect <code>main</code> with branch rules so direct
+        pushes are blocked. Always create a feature or bugfix branch, push that branch,
+        and merge via an approved Pull Request.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3: Getting Latest Changes from Repo to Local -->
+<section id="latest-changes" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge badge-emerald">03 &bull; Syncing Updates</span>
+      <h2>How to Get Latest Changes from GitHub to Your Local Computer</h2>
+      <p>
+        While you work on your task, teammates merge their Pull Requests into <code>main</code>.
+        Here is how to download and integrate those latest changes cleanly.
+      </p>
+    </div>
+
+    <!-- Fetch vs Pull Visual Comparison -->
+    <div class="sync-compare">
+      <div class="card">
+        <h3><code>git fetch</code> &mdash; Safe Check / Download Only</h3>
+        <div class="sync-formula">
+          <span class="pill pill-sky">git fetch origin</span>
+          <span>= Download updates without changing your working files</span>
+        </div>
+        <p>
+          Downloads new commits and branches from GitHub into your remote-tracking
+          branches (like <code>origin/main</code>), leaving your current code untouched so
+          you can inspect what changed first.
+        </p>
+        <div class="code-block">
+          <div class="code-head">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <span>Terminal &mdash; Fetch &amp; Inspect</span>
+          </div>
+          <pre><code><span class="cmd">git fetch</span> origin
+<span class="cmd">git log</span> main..origin/main <span class="flag">--oneline</span></code></pre>
+        </div>
       </div>
 
-      <div class="callout callout-warn">
-        <strong>Company Rule: Never Push Directly to <code>main</code></strong>
+      <div class="card">
+        <h3><code>git pull</code> &mdash; Download &amp; Apply Immediately</h3>
+        <div class="sync-formula">
+          <span class="pill pill-emerald">git pull</span>
+          <span>=</span>
+          <span class="pill pill-sky">git fetch</span>
+          <span>+</span>
+          <span class="pill pill-violet">git merge</span>
+        </div>
         <p>
-          Most company repositories protect <code>main</code> with branch rules so direct
-          pushes are blocked. Always create a feature or bugfix branch, push that branch,
-          and merge via an approved Pull Request.
+          Fetches the latest commits from GitHub <strong>and</strong> immediately merges
+          them into the local branch you currently have checked out.
         </p>
+        <div class="code-block">
+          <div class="code-head">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <span>Terminal &mdash; Pull Latest</span>
+          </div>
+          <pre><code><span class="cmt"># While on your local main branch:</span>
+<span class="cmd">git pull</span> origin main</code></pre>
+        </div>
       </div>
     </div>
-  </section>
 
-  <!-- SECTION 3: Getting Latest Changes from Repo to Local -->
-  <section id="latest-changes" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge badge-emerald">03 &bull; Syncing Updates</span>
-        <h2>How to Get Latest Changes from GitHub to Your Local Computer</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Scenario A: Update Your Feature Branch with Latest <code>main</code></h3>
         <p>
-          While you work on your task, teammates merge their Pull Requests into <code>main</code>.
-          Here is how to download and integrate those latest changes cleanly.
+          Suppose a teammate merged a CSS fix into <code>main</code>, and you want that fix
+          inside your active <code>feature/user-profile</code> branch.
         </p>
-      </div>
-
-      <!-- Fetch vs Pull Visual Comparison -->
-      <div class="sync-compare">
-        <div class="card">
-          <h3><code>git fetch</code> &mdash; Safe Check / Download Only</h3>
-          <div class="sync-formula">
-            <span class="pill pill-sky">git fetch origin</span>
-            <span>= Download updates without changing your working files</span>
+        <div class="code-block">
+          <div class="code-head">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <span>Terminal &mdash; Sync Feature Branch</span>
           </div>
-          <p>
-            Downloads new commits and branches from GitHub into your remote-tracking
-            branches (like <code>origin/main</code>), leaving your current code untouched so
-            you can inspect what changed first.
-          </p>
-          <div class="code-block">
-            <div class="code-head">
-              <div class="code-dots"><span></span><span></span><span></span></div>
-              <span>Terminal &mdash; Fetch &amp; Inspect</span>
-            </div>
-            <pre><code><span class="cmd">git fetch</span> origin
-<span class="cmd">git log</span> main..origin/main <span class="flag">--oneline</span></code></pre>
-          </div>
-        </div>
-
-        <div class="card">
-          <h3><code>git pull</code> &mdash; Download &amp; Apply Immediately</h3>
-          <div class="sync-formula">
-            <span class="pill pill-emerald">git pull</span>
-            <span>=</span>
-            <span class="pill pill-sky">git fetch</span>
-            <span>+</span>
-            <span class="pill pill-violet">git merge</span>
-          </div>
-          <p>
-            Fetches the latest commits from GitHub <strong>and</strong> immediately merges
-            them into the local branch you currently have checked out.
-          </p>
-          <div class="code-block">
-            <div class="code-head">
-              <div class="code-dots"><span></span><span></span><span></span></div>
-              <span>Terminal &mdash; Pull Latest</span>
-            </div>
-            <pre><code><span class="cmt"># While on your local main branch:</span>
-<span class="cmd">git pull</span> origin main</code></pre>
-          </div>
-        </div>
-      </div>
-
-      <div class="grid-2">
-        <div class="card">
-          <h3>Scenario A: Update Your Feature Branch with Latest <code>main</code></h3>
-          <p>
-            Suppose a teammate merged a CSS fix into <code>main</code>, and you want that fix
-            inside your active <code>feature/user-profile</code> branch.
-          </p>
-          <div class="code-block">
-            <div class="code-head">
-              <div class="code-dots"><span></span><span></span><span></span></div>
-              <span>Terminal &mdash; Sync Feature Branch</span>
-            </div>
-            <pre><code><span class="cmt"># 1. Ensure you are on your feature branch</span>
+          <pre><code><span class="cmt"># 1. Ensure you are on your feature branch</span>
 <span class="cmd">git switch</span> feature/user-profile
 
 <span class="cmt"># 2. Download the latest refs from GitHub</span>
@@ -399,21 +389,21 @@
 <span class="cmt"># 3. Merge updated origin/main into your branch</span>
 <span class="cmd">git merge</span> origin/main
 <span class="cmt"># (Alternative if your team prefers linear history: git rebase origin/main)</span></code></pre>
-          </div>
         </div>
+      </div>
 
-        <div class="card">
-          <h3>Scenario B: Pull When You Have Uncommitted Local Changes</h3>
-          <p>
-            If Git refuses to pull because you have unsaved local edits in the same files,
-            temporarily shelve them with <code>git stash</code>, pull, then restore them.
-          </p>
-          <div class="code-block">
-            <div class="code-head">
-              <div class="code-dots"><span></span><span></span><span></span></div>
-              <span>Terminal &mdash; Stash, Pull, Restore</span>
-            </div>
-            <pre><code><span class="cmt"># 1. Temporarily save uncommitted changes</span>
+      <div class="card">
+        <h3>Scenario B: Pull When You Have Uncommitted Local Changes</h3>
+        <p>
+          If Git refuses to pull because you have unsaved local edits in the same files,
+          temporarily shelve them with <code>git stash</code>, pull, then restore them.
+        </p>
+        <div class="code-block">
+          <div class="code-head">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <span>Terminal &mdash; Stash, Pull, Restore</span>
+          </div>
+          <pre><code><span class="cmt"># 1. Temporarily save uncommitted changes</span>
 <span class="cmd">git stash</span>
 
 <span class="cmt"># 2. Safely pull the latest code</span>
@@ -421,163 +411,163 @@
 
 <span class="cmt"># 3. Re-apply your saved local edits</span>
 <span class="cmd">git stash pop</span></code></pre>
-          </div>
         </div>
       </div>
-
-      <!-- Troubleshooting Accordions (Pure HTML details/summary, zero JS) -->
-      <div class="faq-list">
-        <details class="faq">
-          <summary>What if <code>git push</code> is rejected with "Updates were rejected because the remote contains
-            work..."?</summary>
-          <div class="faq-body">
-            <p>
-              This means someone else (or you from another machine) pushed commits to that same
-              branch on GitHub after your last pull. Pull first to integrate remote commits,
-              then push again:
-            </p>
-            <div class="code-block">
-              <pre><code><span class="cmd">git pull</span> <span class="flag">--rebase</span> origin feature/user-profile
-<span class="cmd">git push</span></code></pre>
-            </div>
-          </div>
-        </details>
-
-        <details class="faq">
-          <summary>What happens if a pull or merge causes a Merge Conflict?</summary>
-          <div class="faq-body">
-            <p>
-              A conflict happens when both you and a teammate edited the exact same lines of a
-              file. Git pauses and marks the file with <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>,
-              <code>=======</code>, and <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>. Open the file,
-              keep the correct code, remove the conflict markers, and finalize the merge:
-            </p>
-            <div class="code-block">
-              <pre><code><span class="cmd">git add</span> conflicted-file.css
-<span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"chore: resolve merge conflict with main"</span></code></pre>
-            </div>
-          </div>
-        </details>
-      </div>
     </div>
-  </section>
 
-  <!-- SECTION 4: Multiple Commits in a Single Day (With Full Example) -->
-  <section id="daily-commits" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge badge-amber">04 &bull; Multiple Commits in One Day</span>
-        <h2>How to Make More Commits in a Single Day (With Example)</h2>
-        <p>
-          Professional developers don't make one giant commit at 5:00 PM called
-          <code>"today's work"</code>. Instead, they make <strong>small, atomic commits</strong>
-          every time a logical sub-task works. You can commit locally 5&ndash;10 times a day
-          and push once at the end (or push a few times during the day).
-        </p>
-      </div>
+    <!-- Troubleshooting Accordions (Pure HTML details/summary, zero JS) -->
+    <div class="faq-list">
+      <details class="faq">
+        <summary>What if <code>git push</code> is rejected with "Updates were rejected because the remote contains
+          work..."?</summary>
+        <div class="faq-body">
+          <p>
+            This means someone else (or you from another machine) pushed commits to that same
+            branch on GitHub after your last pull. Pull first to integrate remote commits,
+            then push again:
+          </p>
+          <div class="code-block">
+            <pre><code><span class="cmd">git pull</span> <span class="flag">--rebase</span> origin feature/user-profile
+<span class="cmd">git push</span></code></pre>
+          </div>
+        </div>
+      </details>
 
-      <div class="callout callout-tip">
-        <strong>Key Principle: 1 Logical Change = 1 Commit</strong>
-        <p>
-          Every time you finish a discrete step &mdash; creating an HTML layout, styling a card,
-          fixing a mobile bug, or updating docs &mdash; run <code>git add</code> and
-          <code>git commit</code> right away. Smaller commits make code review faster and
-          make reverting a single bug effortless.
-        </p>
-      </div>
+      <details class="faq">
+        <summary>What happens if a pull or merge causes a Merge Conflict?</summary>
+        <div class="faq-body">
+          <p>
+            A conflict happens when both you and a teammate edited the exact same lines of a
+            file. Git pauses and marks the file with <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>,
+            <code>=======</code>, and <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>. Open the file,
+            keep the correct code, remove the conflict markers, and finalize the merge:
+          </p>
+          <div class="code-block">
+            <pre><code><span class="cmd">git add</span> conflicted-file.css
+<span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"chore: resolve merge conflict with main"</span></code></pre>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
 
-      <h3 style="margin: 30px 0 6px;">Example Workday: Building a "User Profile Card" on Branch
-        <code>feature/user-profile</code>
-      </h3>
-      <p style="margin: 0 0 12px; color: var(--text-muted);">
-        Imagine you start at 9:30 AM after cloning the company repo and running
-        <code>git switch -c feature/user-profile</code>. Here is how you create <strong>5 clean commits</strong> in
-        one day:
+<!-- SECTION 4: Multiple Commits in a Single Day (With Full Example) -->
+<section id="daily-commits" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge badge-amber">04 &bull; Multiple Commits in One Day</span>
+      <h2>How to Make More Commits in a Single Day (With Example)</h2>
+      <p>
+        Professional developers don't make one giant commit at 5:00 PM called
+        <code>"today's work"</code>. Instead, they make <strong>small, atomic commits</strong>
+        every time a logical sub-task works. You can commit locally 5&ndash;10 times a day
+        and push once at the end (or push a few times during the day).
       </p>
+    </div>
 
-      <!-- Vertical 5-Commit Day Timeline -->
-      <div class="timeline">
-        <article class="tl-item">
-          <div class="tl-meta">
-            <span class="tl-time">09:45 AM</span>
-            <span class="pill pill-emerald">Commit #1 &bull; feat</span>
-            <span class="tl-hash">a1b2c3d</span>
-          </div>
-          <h3>Build the semantic HTML structure</h3>
-          <p>
-            You create <code>profile.html</code> with the avatar, name, role, and stats container.
-            Before touching any CSS, commit this working HTML milestone.
-          </p>
-          <div class="code-block">
-            <pre><code><span class="cmd">git add</span> profile.html
+    <div class="callout callout-tip">
+      <strong>Key Principle: 1 Logical Change = 1 Commit</strong>
+      <p>
+        Every time you finish a discrete step &mdash; creating an HTML layout, styling a card,
+        fixing a mobile bug, or updating docs &mdash; run <code>git add</code> and
+        <code>git commit</code> right away. Smaller commits make code review faster and
+        make reverting a single bug effortless.
+      </p>
+    </div>
+
+    <h3 style="margin: 30px 0 6px;">Example Workday: Building a "User Profile Card" on Branch
+      <code>feature/user-profile</code>
+    </h3>
+    <p style="margin: 0 0 12px; color: var(--text-muted);">
+      Imagine you start at 9:30 AM after cloning the company repo and running
+      <code>git switch -c feature/user-profile</code>. Here is how you create <strong>5 clean commits</strong> in
+      one day:
+    </p>
+
+    <!-- Vertical 5-Commit Day Timeline -->
+    <div class="timeline">
+      <article class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-time">09:45 AM</span>
+          <span class="pill pill-emerald">Commit #1 &bull; feat</span>
+          <span class="tl-hash">a1b2c3d</span>
+        </div>
+        <h3>Build the semantic HTML structure</h3>
+        <p>
+          You create <code>profile.html</code> with the avatar, name, role, and stats container.
+          Before touching any CSS, commit this working HTML milestone.
+        </p>
+        <div class="code-block">
+          <pre><code><span class="cmd">git add</span> profile.html
 <span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"feat: add user profile card HTML structure"</span></code></pre>
-          </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="tl-item">
-          <div class="tl-meta">
-            <span class="tl-time">11:15 AM</span>
-            <span class="pill pill-sky">Commit #2 &bull; style</span>
-            <span class="tl-hash">d4e5f6a</span>
-          </div>
-          <h3>Add card layout and typography styles</h3>
-          <p>
-            You write <code>profile.css</code> for card padding, shadows, flexbox alignment,
-            and color variables. Commit the styling separately from the HTML.
-          </p>
-          <div class="code-block">
-            <pre><code><span class="cmd">git add</span> profile.css
+      <article class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-time">11:15 AM</span>
+          <span class="pill pill-sky">Commit #2 &bull; style</span>
+          <span class="tl-hash">d4e5f6a</span>
+        </div>
+        <h3>Add card layout and typography styles</h3>
+        <p>
+          You write <code>profile.css</code> for card padding, shadows, flexbox alignment,
+          and color variables. Commit the styling separately from the HTML.
+        </p>
+        <div class="code-block">
+          <pre><code><span class="cmd">git add</span> profile.css
 <span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"style: style user profile card and stats grid"</span></code></pre>
-          </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="tl-item">
-          <div class="tl-meta">
-            <span class="tl-time">01:30 PM</span>
-            <span class="pill pill-emerald">Commit #3 &bull; feat</span>
-            <span class="tl-hash">7b8c9d0</span>
-          </div>
-          <h3>Add user bio section and verified badge</h3>
-          <p>
-            After lunch, you add a new bio block in <code>profile.html</code> and its badge styles
-            in <code>profile.css</code>. Both files belong to this one feature increment.
-          </p>
-          <div class="code-block">
-            <pre><code><span class="cmd">git add</span> profile.html profile.css
+      <article class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-time">01:30 PM</span>
+          <span class="pill pill-emerald">Commit #3 &bull; feat</span>
+          <span class="tl-hash">7b8c9d0</span>
+        </div>
+        <h3>Add user bio section and verified badge</h3>
+        <p>
+          After lunch, you add a new bio block in <code>profile.html</code> and its badge styles
+          in <code>profile.css</code>. Both files belong to this one feature increment.
+        </p>
+        <div class="code-block">
+          <pre><code><span class="cmd">git add</span> profile.html profile.css
 <span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"feat: add bio block and verified badge"</span></code></pre>
-          </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="tl-item">
-          <div class="tl-meta">
-            <span class="tl-time">03:10 PM</span>
-            <span class="pill pill-amber">Commit #4 &bull; fix</span>
-            <span class="tl-hash">1f2e3d4</span>
-          </div>
-          <h3>Fix mobile layout overflow you spotted while testing</h3>
-          <p>
-            Testing at 375px width reveals the stats row overflows horizontally. You add a
-            <code>@media</code> rule in <code>profile.css</code> and commit the bugfix on its own.
-          </p>
-          <div class="code-block">
-            <pre><code><span class="cmd">git add</span> profile.css
+      <article class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-time">03:10 PM</span>
+          <span class="pill pill-amber">Commit #4 &bull; fix</span>
+          <span class="tl-hash">1f2e3d4</span>
+        </div>
+        <h3>Fix mobile layout overflow you spotted while testing</h3>
+        <p>
+          Testing at 375px width reveals the stats row overflows horizontally. You add a
+          <code>@media</code> rule in <code>profile.css</code> and commit the bugfix on its own.
+        </p>
+        <div class="code-block">
+          <pre><code><span class="cmd">git add</span> profile.css
 <span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"fix: stack profile stats vertically on mobile"</span></code></pre>
-          </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="tl-item commit-end">
-          <div class="tl-meta">
-            <span class="tl-time">04:45 PM</span>
-            <span class="pill pill-violet">Commit #5 &bull; docs + Push All</span>
-            <span class="tl-hash">9a8b7c6</span>
-          </div>
-          <h3>Document component classes &amp; push all 5 commits to GitHub</h3>
-          <p>
-            You add usage notes in <code>README.md</code>, make your 5th commit, inspect the
-            day's history with <code>git log --oneline</code>, and push all 5 commits at once!
-          </p>
-          <div class="code-block">
-            <pre><code><span class="cmd">git add</span> README.md
+      <article class="tl-item commit-end">
+        <div class="tl-meta">
+          <span class="tl-time">04:45 PM</span>
+          <span class="pill pill-violet">Commit #5 &bull; docs + Push All</span>
+          <span class="tl-hash">9a8b7c6</span>
+        </div>
+        <h3>Document component classes &amp; push all 5 commits to GitHub</h3>
+        <p>
+          You add usage notes in <code>README.md</code>, make your 5th commit, inspect the
+          day's history with <code>git log --oneline</code>, and push all 5 commits at once!
+        </p>
+        <div class="code-block">
+          <pre><code><span class="cmd">git add</span> README.md
 <span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"docs: document profile card CSS classes"</span>
 
 <span class="cmt"># View today's 5 local commits before pushing:</span>
@@ -590,25 +580,25 @@ a1b2c3d feat: add user profile card HTML structure</span>
 
 <span class="cmt"># Push all 5 commits together to your GitHub feature branch:</span>
 <span class="cmd">git push</span> <span class="flag">-u</span> origin feature/user-profile</code></pre>
-          </div>
-        </article>
-      </div>
+        </div>
+      </article>
+    </div>
 
-      <!-- Splitting already-edited changes + Commit Prefixes -->
-      <div class="grid-2">
-        <div class="card">
-          <h3>Already Edited 4 Things Without Committing? Split Them!</h3>
-          <p>
-            Even if you forgot to commit during the day and changed multiple files, you do
-            <strong>not</strong> have to lump them into one commit with <code>git add .</code>.
-            Stage and commit files selectively:
-          </p>
-          <div class="code-block">
-            <div class="code-head">
-              <div class="code-dots"><span></span><span></span><span></span></div>
-              <span>Terminal &mdash; Selective &amp; Patch Staging</span>
-            </div>
-            <pre><code><span class="cmt"># Commit 1: stage only HTML file</span>
+    <!-- Splitting already-edited changes + Commit Prefixes -->
+    <div class="grid-2">
+      <div class="card">
+        <h3>Already Edited 4 Things Without Committing? Split Them!</h3>
+        <p>
+          Even if you forgot to commit during the day and changed multiple files, you do
+          <strong>not</strong> have to lump them into one commit with <code>git add .</code>.
+          Stage and commit files selectively:
+        </p>
+        <div class="code-block">
+          <div class="code-head">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <span>Terminal &mdash; Selective &amp; Patch Staging</span>
+          </div>
+          <pre><code><span class="cmt"># Commit 1: stage only HTML file</span>
 <span class="cmd">git add</span> navbar.html
 <span class="cmd">git commit</span> <span class="flag">-m</span> <span class="str">"feat: add navbar markup"</span>
 
@@ -618,117 +608,117 @@ a1b2c3d feat: add user profile card HTML structure</span>
 
 <span class="cmt"># Bonus: stage specific lines inside ONE file interactively</span>
 <span class="cmd">git add</span> <span class="flag">-p</span> styles.css</code></pre>
-          </div>
-        </div>
-
-        <div class="card">
-          <h3>Professional Commit Message Prefixes</h3>
-          <p>
-            Using standard prefixes (Conventional Commits) keeps your GitHub history readable
-            when making many commits every day:
-          </p>
-          <ul style="margin: 0; padding-left: 18px; color: var(--text-muted); line-height: 1.9;">
-            <li><code>feat:</code> &mdash; A new feature or UI section</li>
-            <li><code>fix:</code> &mdash; A bug or layout issue fix</li>
-            <li><code>style:</code> &mdash; CSS styling, spacing, or formatting</li>
-            <li><code>refactor:</code> &mdash; Code cleanup without changing behavior</li>
-            <li><code>docs:</code> &mdash; README or code documentation updates</li>
-            <li><code>chore:</code> &mdash; Config, dependencies, or build setup</li>
-          </ul>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- SECTION 5: Quick Reference Cheat Sheet -->
-  <section id="cheat-sheet" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge badge-sky">05 &bull; Quick Reference</span>
-        <h2>Essential Git Commands Cheat Sheet</h2>
-        <p>Bookmark this table for your everyday developer workflow.</p>
-      </div>
-
-      <div class="table-wrap">
-        <table class="cheat-table">
-          <thead>
-            <tr>
-              <th>Goal</th>
-              <th>Command</th>
-              <th>When to Use</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Start local repo</td>
-              <td><code>git init</code></td>
-              <td>Once when creating a brand-new local project folder.</td>
-            </tr>
-            <tr>
-              <td>Download company repo</td>
-              <td><code>git clone &lt;url&gt;</code></td>
-              <td>Once on Day 1 to copy an existing GitHub repository locally.</td>
-            </tr>
-            <tr>
-              <td>Create &amp; switch branch</td>
-              <td><code>git switch -c feature/name</code></td>
-              <td>Before starting any new feature or bugfix ticket.</td>
-            </tr>
-            <tr>
-              <td>Check modified files</td>
-              <td><code>git status</code></td>
-              <td>Before staging or committing, to verify what changed.</td>
-            </tr>
-            <tr>
-              <td>Stage specific file(s)</td>
-              <td><code>git add file1.html file2.css</code></td>
-              <td>To group related changes cleanly into separate commits.</td>
-            </tr>
-            <tr>
-              <td>Commit staged snapshot</td>
-              <td><code>git commit -m "type: message"</code></td>
-              <td>After every small working milestone (multiple times per day).</td>
-            </tr>
-            <tr>
-              <td>Push first time (branch)</td>
-              <td><code>git push -u origin &lt;branch&gt;</code></td>
-              <td>First push of a new branch to link it with GitHub.</td>
-            </tr>
-            <tr>
-              <td>Push later commits</td>
-              <td><code>git push</code></td>
-              <td>Upload new local commits on an already-linked branch.</td>
-            </tr>
-            <tr>
-              <td>Get latest without merging</td>
-              <td><code>git fetch origin</code></td>
-              <td>Safely download teammates' updates to inspect before merging.</td>
-            </tr>
-            <tr>
-              <td>Get &amp; merge latest changes</td>
-              <td><code>git pull origin main</code></td>
-              <td>Sync your local <code>main</code> branch with GitHub.</td>
-            </tr>
-            <tr>
-              <td>Merge latest main into branch</td>
-              <td><code>git merge origin/main</code></td>
-              <td>After <code>git fetch origin</code>, bring team updates into your branch.</td>
-            </tr>
-            <tr>
-              <td>Save edits temporarily</td>
-              <td><code>git stash</code> / <code>git stash pop</code></td>
-              <td>Shelve uncommitted edits before pulling or switching branches.</td>
-            </tr>
-            <tr>
-              <td>View commit history</td>
-              <td><code>git log --oneline -n 10</code></td>
-              <td>Review your recent commits before pushing or opening a PR.</td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="card">
+        <h3>Professional Commit Message Prefixes</h3>
+        <p>
+          Using standard prefixes (Conventional Commits) keeps your GitHub history readable
+          when making many commits every day:
+        </p>
+        <ul style="margin: 0; padding-left: 18px; color: var(--text-muted); line-height: 1.9;">
+          <li><code>feat:</code> &mdash; A new feature or UI section</li>
+          <li><code>fix:</code> &mdash; A bug or layout issue fix</li>
+          <li><code>style:</code> &mdash; CSS styling, spacing, or formatting</li>
+          <li><code>refactor:</code> &mdash; Code cleanup without changing behavior</li>
+          <li><code>docs:</code> &mdash; README or code documentation updates</li>
+          <li><code>chore:</code> &mdash; Config, dependencies, or build setup</li>
+        </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- SECTION 5: Quick Reference Cheat Sheet -->
+<section id="cheat-sheet" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-badge badge-sky">05 &bull; Quick Reference</span>
+      <h2>Essential Git Commands Cheat Sheet</h2>
+      <p>Bookmark this table for your everyday developer workflow.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table class="cheat-table">
+        <thead>
+          <tr>
+            <th>Goal</th>
+            <th>Command</th>
+            <th>When to Use</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Start local repo</td>
+            <td><code>git init</code></td>
+            <td>Once when creating a brand-new local project folder.</td>
+          </tr>
+          <tr>
+            <td>Download company repo</td>
+            <td><code>git clone &lt;url&gt;</code></td>
+            <td>Once on Day 1 to copy an existing GitHub repository locally.</td>
+          </tr>
+          <tr>
+            <td>Create &amp; switch branch</td>
+            <td><code>git switch -c feature/name</code></td>
+            <td>Before starting any new feature or bugfix ticket.</td>
+          </tr>
+          <tr>
+            <td>Check modified files</td>
+            <td><code>git status</code></td>
+            <td>Before staging or committing, to verify what changed.</td>
+          </tr>
+          <tr>
+            <td>Stage specific file(s)</td>
+            <td><code>git add file1.html file2.css</code></td>
+            <td>To group related changes cleanly into separate commits.</td>
+          </tr>
+          <tr>
+            <td>Commit staged snapshot</td>
+            <td><code>git commit -m "type: message"</code></td>
+            <td>After every small working milestone (multiple times per day).</td>
+          </tr>
+          <tr>
+            <td>Push first time (branch)</td>
+            <td><code>git push -u origin &lt;branch&gt;</code></td>
+            <td>First push of a new branch to link it with GitHub.</td>
+          </tr>
+          <tr>
+            <td>Push later commits</td>
+            <td><code>git push</code></td>
+            <td>Upload new local commits on an already-linked branch.</td>
+          </tr>
+          <tr>
+            <td>Get latest without merging</td>
+            <td><code>git fetch origin</code></td>
+            <td>Safely download teammates' updates to inspect before merging.</td>
+          </tr>
+          <tr>
+            <td>Get &amp; merge latest changes</td>
+            <td><code>git pull origin main</code></td>
+            <td>Sync your local <code>main</code> branch with GitHub.</td>
+          </tr>
+          <tr>
+            <td>Merge latest main into branch</td>
+            <td><code>git merge origin/main</code></td>
+            <td>After <code>git fetch origin</code>, bring team updates into your branch.</td>
+          </tr>
+          <tr>
+            <td>Save edits temporarily</td>
+            <td><code>git stash</code> / <code>git stash pop</code></td>
+            <td>Shelve uncommitted edits before pulling or switching branches.</td>
+          </tr>
+          <tr>
+            <td>View commit history</td>
+            <td><code>git log --oneline -n 10</code></td>
+            <td>Review your recent commits before pushing or opening a PR.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="footer">
